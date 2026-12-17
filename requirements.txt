@@ -1,0 +1,4 @@
+flet[all]==1.1.4
+flet-video==1.1.4
+requests==2.34.2
+pyjnius
